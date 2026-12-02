@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#004d2b">
+    <title>Admin Dashboard | Christ the Saviour Medical Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kiosk.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="staff-shell" data-page="staff">
+    <header class="staff-header">
+        <a class="brand-lockup" href="index.html">
+            <img src="LOGOCLRBG.png" alt="">
+            <span class="brand-name"><strong>CHRIST THE SAVIOUR</strong><span>ADMIN DASHBOARD</span></span>
+        </a>
+        <a class="btn btn-outline btn-small" href="index.html"><span aria-hidden="true">&larr;</span> Back to kiosk</a>
+    </header>
+
+    <main id="staff-login" class="staff-login">
+        <section class="page-hero">
+            <span class="eyebrow">Administrator access</span>
+            <h1>Manage kiosk information.</h1>
+            <p>Sign in to update hospital details, services, contacts, queue information, FAQs, and announcements.</p>
+        </section>
+        <form id="admin-login-form" class="login-card admin-login-card">
+            <div class="card-label">Secure area</div>
+            <h2>Admin Login</h2>
+            <div class="form-field">
+                <label for="admin-username">Username</label>
+                <input id="admin-username" name="username" type="text" autocomplete="username" required>
+            </div>
+            <div class="form-field" style="margin-top:14px">
+                <label for="admin-password">Password</label>
+                <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+            </div>
+            <p id="admin-login-error" class="admin-login-error" role="alert" aria-live="polite"></p>
+            <button class="btn" type="submit">Sign in <span aria-hidden="true">&rarr;</span></button>
+        </form>
+        <div class="notice-box staff-login-note">This kiosk prototype saves edits in this browser. The sign-in is a front-end gate; use server authentication before publishing it for real administrative access.</div>
+    </main>
+
+    <div id="staff-dashboard" hidden>
+        <div class="staff-layout">
+            <aside class="staff-sidebar">
+                <p id="staff-role-label">Administrator</p>
+                <nav class="staff-tabs" id="staff-tabs" aria-label="Management sections"></nav>
+            </aside>
+            <main class="staff-main">
+                <div class="staff-main-heading">
+                    <div><h1 id="staff-heading">Dashboard</h1><p id="staff-subheading">Manage kiosk information.</p></div>
+                    <button class="btn btn-outline btn-small" id="staff-logout" type="button">Log out</button>
+                </div>
+                <div id="staff-panel"></div>
+            </main>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="kiosk.js"></script>
+</body>
+</html>
